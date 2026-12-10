@@ -1,0 +1,12 @@
+{
+  "slug": "garland-audit",
+  "nodeId": "garland-audit",
+  "title": "Garland spending audit",
+  "shortLabel": "Garland audit",
+  "question": "Where does Garland's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-garland-audit",
+  "benchmarkToolsSha": null
+}
